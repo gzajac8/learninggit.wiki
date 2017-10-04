@@ -1,15 +1,10 @@
-# Project Title
+# SailPoint OOTB Connector List
 
-One Paragraph of project description goes here
+This list below is the list of all OOTB Connectors in IdentityIQ today (Oct 2017). These connectors are broken up by complexity.
 
-## Getting Started
+## Complex Connectors
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
-
-### Prerequisites
-
-## Built With
-
-* [Dropwizard](http://www.dropwizard.io/1.0.2/docs/) - The web framework used
+* [Cerner](http://www.dropwizard.io/1.0.2/docs/) - The web framework used
+* [Cerner](Cerner)
 * [Maven](https://maven.apache.org/) - Dependency Management
 * [ROME](https://rometools.github.io/rome/) - Used to generate RSS Feeds
