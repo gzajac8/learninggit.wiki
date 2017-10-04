@@ -2,6 +2,6 @@
 
 ## Contents
 
-* [SailPoint Connectors](Applications) - New Hire Flow
+* [SailPoint Connectors](Applications)
 * [Framework](Framework)
-* [More PAges](Framework)
+* [More Pages](Framework)
