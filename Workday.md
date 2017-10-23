@@ -1,0 +1,2 @@
+openconnector.connector.WorkDay=trace
+openconnector.connector.WorkdayTransactionLogCriteria=trace
